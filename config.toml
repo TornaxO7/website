@@ -61,16 +61,6 @@ generate_robots_txt = true
 
 # Configuration of the Markdown rendering
 [markdown]
-# When set to "true", all code blocks are highlighted.
-highlight_code = true
-
-# A list of directories used to search for additional `.sublime-syntax` and `.tmTheme` files.
-extra_syntaxes_and_themes = ["extra-themes"]
-
-# The theme to use for code highlighting.
-# See below for list of allowed values.
-highlight_theme = "tokyo-night-storm"
-
 # When set to "true", emoji aliases translated to their corresponding
 # Unicode emoji equivalent in the rendered Markdown files. (e.g.: :smile: => 😄)
 render_emoji = true
@@ -90,6 +80,29 @@ lazy_async_image = false
 
 # Whether footnotes are rendered in the GitHub-style (at the bottom, with back references) or plain (in the place, where they are defined)
 bottom_footnotes = true
+
+[markdown.highlighting]
+error_on_missing_language = false
+
+# Whether to use inline hex colours (`inline`) or CSS classes (`class`) 
+style = "inline"
+
+theme = "tokyo-night"
+
+# A list of files for additional JSON TextMate grammars
+extra_grammars = []
+
+# A list of files for additional JSON TextMate themes
+# Get themes from https://textmate-grammars-themes.netlify.app/
+extra_themes = ["extra-themes/tokyo-night.json"]
+
+# Where to insert the data attributes for codeblocks. Default to on the <code> element.
+# Other options are: "pre", "both" and "none"
+data_attr_position = "code"
+
+# Whether the generated CSS should set color-scheme when using a dual theme
+# Defaults to `true`
+add_color_scheme = true
 
 # Various slugification strategies, see below for details
 # Defaults to everything being a slug
