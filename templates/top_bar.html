@@ -19,5 +19,15 @@
 
   <div class="font-size-big top-bar-center">{{ section.title }}</div>
 
-  <div class="top-bar-right"></div>
+  <div class="top-bar-right">
+    {% if show_rss | default(value=false) and config.generate_feeds %}
+    <a
+      href="{{ get_url(path='rss.xml', trailing_slash=false) }}"
+      title="RSS feed"
+      class="top-bar-right"
+    >
+      {% include "icons/rss.html" %}
+    </a>
+    {% endif %}
+  </div>
 </div>
